@@ -7,7 +7,7 @@
   },
   "dxapi": "1.0.0",
   "openSource": true,
-  "version": "1.3.0",
+  "version": "1.3.1",
   "inputSpec": [
     {
       "name": "vcf",
