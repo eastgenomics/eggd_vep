@@ -79,16 +79,16 @@
     "file": "src/code.sh",
     "assetDepends": [
       {
-        "name": "bedtools",
+        "name": "bedtools_asset_v2.31.1",
         "project": "project-Fkb6Gkj433GVVvj73J7x8KbV",
-        "folder": "/app_assets/bedtools/bedtools_v2.30.0",
-        "version": "2.30.0"
+        "folder": "/app_assets/bedtools/bedtools_v2.31.1",
+        "version": "2.31.1"
       },
       {
-        "name": "htslib",
+        "name": "htslib_suite_asset",
         "project": "project-Fkb6Gkj433GVVvj73J7x8KbV",
-        "folder": "/app_assets/htslib/htslib_v1.15.0",
-        "version": "1.15.0"
+        "folder": "/app_assets/htslib/htslib_v1.24.0",
+        "version": "1.24"
       }
     ]
   },
